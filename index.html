@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Checker</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">TruthScanner</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Fake News Checker</h1>
+            <p>Analyze text and detect misinformation instantly using keyword-based detection.</p>
+        </div>
+    </section>
+
+    <!-- Main Card -->
+    <div class="container">
+        <div class="card">
+            <h2>Paste Any News/Article Below</h2>
+
+            <textarea id="newsText" placeholder="Paste content here..."></textarea>
+
+            <button onclick="analyzeText()">Analyze</button>
+
+            <div id="result" class="result hidden">
+                <h3>Analysis Result</h3>
+                <p id="score"></p>
+                <p id="verdict"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
