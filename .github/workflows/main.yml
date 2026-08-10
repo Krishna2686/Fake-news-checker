@@ -1,0 +1,27 @@
+name: Fake News Checker CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check-project:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check project files
+        run: |
+          test -f index.html
+          test -f script.js
+          test -f style.css
+          echo "All required project files are present!"
+
+      - name: Workflow successful
+        run: echo "Fake News Checker CI completed successfully!"
